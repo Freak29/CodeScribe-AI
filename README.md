@@ -3,6 +3,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1jIw6wM2qE-wpEDGuHQl-N4MckMO8na3G?usp=sharing) 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/downloads/)
+![Status](https://img.shields.io/badge/status-complete-green.svg)
 
 **CodeScribe AI** is a powerful proof-of-concept tool that bridges the physical and digital worlds of programming. It transforms handwritten pseudocode or algorithms from an image into clean, executable Python code. Leveraging a sophisticated pipeline of computer vision and a Large Language Model (LLM), it not only generates the code but also allows you to interactively ask questions about its logic, complexity, and functionality.
 
